@@ -3,4 +3,5 @@
 - [Architecture](Architecture)
 - [Verdicts and history](Verdicts-and-history)
 - [Testing and development](Testing-and-development)
+- [Security and website checks](Security-and-website-checks)
 - [Security policy](https://github.com/ahmershahdev/cronwitness/security/policy)
