@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Install and run](Install-and-run)
+- [Architecture](Architecture)
+- [Verdicts and history](Verdicts-and-history)
+- [Testing and development](Testing-and-development)
+- [Security policy](https://github.com/ahmershahdev/cronwitness/security/policy)
