@@ -7,10 +7,9 @@ The HTML uses a hash-based content security policy for its structured data. CSS 
 hashes, so a changed asset receives a new URL. [Static content security policy guidance](https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/CSP)
 
 The public deployment includes canonical links, Open Graph and social cards, an installation breadcrumb,
-structured application data, a sitemap, and the two LLM text files. The project-level robots file is available
-in the site directory. Search engine crawlers look for robots rules at the hostname root.
+structured application data, a sitemap, and the two LLM text files. The custom domain serves [robots.txt](https://cronwitness.ahmershah.dev/robots.txt) at its root.
 
-GitHub Pages supplies the public edge and TLS. The Docker origin sets its own response headers and request
+GitHub Pages hosts the public site. The Docker origin sets its own response headers and request
 limits. Website load tests run only inside the isolated Docker network.
 
 ## Tests

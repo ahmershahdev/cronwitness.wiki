@@ -4,17 +4,7 @@ CronWitness runs a namespace-scoped Kopf operator. The operator observes finishe
 Witness, checks the job outputs, and writes the result. Kubernetes resource reads from Headlamp use the viewer's
 permissions.
 
-```mermaid
-flowchart LR
-    CronJob --> Job --> Operator
-    Witness --> Operator
-    Operator --> Checks[PostgreSQL, MySQL, S3, HTTP]
-    Checks --> Operator
-    Operator --> Status[Witness status and events]
-    Operator --> History[(TimescaleDB)]
-    Status --> Headlamp
-    History --> API[Read-only history API]
-```
+![CronWitness components and data flow](https://raw.githubusercontent.com/ahmershahdev/cronwitness/main/docs/assets/cronwitness-architecture.png)
 
 Persistent history is optional. The TimescaleDB hypertable stores each run as JSONB under the composite key
 of Witness UID, job finish time, and Job UID. It applies a 90-day retention policy.

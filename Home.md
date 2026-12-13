@@ -2,7 +2,7 @@
 
 # CronWitness
 
-[Public website](https://ahmershahdev.github.io/cronwitness/) ·
+[Public website](https://cronwitness.ahmershah.dev/) ·
 [Source repository](https://github.com/ahmershahdev/cronwitness)
 
 CronWitness verifies what scheduled Kubernetes Jobs produced. A Witness names a CronJob and declares expectations
