@@ -35,5 +35,7 @@ The screenshots come from a sample export in a disposable cluster.
 [Engineering case study](https://ahmershah.dev/blogs/cronwitness-case-study-kubernetes-job-output) ·
 [A Row Count Has a Timestamp Too](https://ahmershah.dev/blogs/a-row-count-has-a-timestamp-too)
 
+The [Helm chart](https://artifacthub.io/packages/helm/cronwitness/cronwitness) and [Headlamp plugin](https://artifacthub.io/packages/headlamp/cronwitness-headlamp/cronwitness) are available on Artifact Hub.
+
 The walkthrough uses a disposable kind fixture. It compares two completed Jobs in Headlamp
 and opens the recorded measurement for each. The [kind demo](https://github.com/ahmershahdev/cronwitness/blob/main/docs/demo.md) reproduces the PostgreSQL checks.
